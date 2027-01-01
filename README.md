@@ -50,7 +50,7 @@ The arithmetic circuit will be designed and simulated using TL-Verilog in Makerc
 
 ## 7. Simulation Results
 
-Waveform screenshots and simulation results will be added after successful implementation.
+Simulation results, waveform outputs, and design screenshots are included in the `Screenshots` folder.
 
 ## 8. Conclusion
 
