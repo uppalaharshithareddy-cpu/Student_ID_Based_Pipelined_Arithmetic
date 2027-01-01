@@ -75,3 +75,24 @@ This allows the intermediate result to be registered between stages and makes th
 ## 7. Conclusion
 
 The student-ID-based arithmetic circuit was implemented using TL-Verilog in Makerchip. The design uses two pipeline stages and alternate-cycle valid control to perform the assigned arithmetic operation. The expected arithmetic result is 594.
+## 8. Cycle-by-Cycle Pipeline Propagation
+
+The arithmetic operation is performed through two pipeline stages.
+
+| Pipeline Stage | Operation | Result |
+|---|---|---|
+| @0 | Input values are provided | A = 50, B = 4, C = 11 |
+| @1 | Addition | Sum = 50 + 4 = 54 |
+| @2 | Multiplication | Output = 54 × 11 = 594 |
+
+### Valid Signal Propagation
+
+1. At @0, valid_in indicates whether the input data is accepted.
+2. At @1, valid_s1 carries the validity information from the first stage.
+3. At @2, valid_out carries the validity information to the output stage.
+
+The output is considered valid when valid_out is HIGH.
+
+### Final Observation
+
+The two-stage pipeline separates addition and multiplication. The valid signal travels along with the corresponding data, ensuring correct output identification.
