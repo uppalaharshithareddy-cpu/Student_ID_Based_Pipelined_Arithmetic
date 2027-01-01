@@ -96,3 +96,22 @@ The output is considered valid when valid_out is HIGH.
 ### Final Observation
 
 The two-stage pipeline separates addition and multiplication. The valid signal travels along with the corresponding data, ensuring correct output identification.
+## 9. Justification of Pipeline Partitioning
+
+The arithmetic operation (A + B) × C is divided into two pipeline stages.
+
+**Stage 1 – Addition:**
+The first stage calculates the sum of A and B.
+
+**Stage 2 – Multiplication:**
+The second stage multiplies the intermediate sum by C.
+
+**Reasons for using two stages:**
+
+1. Separates addition and multiplication operations.
+2. Reduces the amount of combinational work in each stage.
+3. Makes the design easier to understand and verify.
+4. Allows intermediate results to be stored between stages.
+5. Supports efficient data flow through the pipeline.
+
+Thus, a two-stage pipeline is selected according to the assigned student ID.
